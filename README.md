@@ -1,8 +1,6 @@
 # Pandas Lab
 
-This project explores study habits in a synthetic interdisciplinary Bachelor
-of AI scenario. It introduces core Pandas, NumPy, and Matplotlib techniques
-through a student-made data-analysis exercise.
+This project introduces us to core Pandas, NumPy, and Matplotlib techniques through a student-made data-analysis exercise.
 
 ## Notebook
 
