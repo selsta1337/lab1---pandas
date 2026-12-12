@@ -1,28 +1,33 @@
 # Pandas Lab
 
-This project builds on the AI, Pandas and data-science exercises in the reference
+This project explores study habits in a synthetic interdisciplinary Bachelor
+of AI scenario. It introduces core Pandas, NumPy, and Matplotlib techniques
+through a student-made data-analysis exercise.
 
+## Notebook
 
-## Tactical notebook
+`lab1pandas.ipynb` compares technical AI subjects with interdisciplinary
+subjects such as ethics, cognitive science, and human-computer interaction.
+The notebook includes:
 
-`version_alpha_tactical.ipynb` tests one focused question: *
+- A reproducible synthetic dataset with 240 student records
+- Missing-value and duplicate-row checks
+- Mean, median, standard deviation, and quartile calculations
+- A technical-versus-interdisciplinary group comparison
+- Cohen's d and a majority baseline
+- Histograms, box plots, scatter plots, confidence intervals, and a correlation map
 
-The notebook includes a title, learning objectives, background theory, worked
-examples, an analysis, discussion, and conclusion. Its code uses pandas,
-NumPy, Matplotlib, and scikit-learn to summarize the data, compare group means,
-calculate Cohen's d, and check simple prediction baselines.
-
-In the dataset, target `0` means malignant and target `1` means benign. The
-best threshold is selected using the full dataset, so its accuracy is an
-exploratory result—not independent model validation. This notebook is for
-learning and is not a clinical diagnostic tool.
+The data are simulated for learning. They do not represent real students, and
+the analysis is descriptive rather than causal.
 
 ## Run the notebook
 
-Install the required Python packages, then open the notebook in Jupyter or
-VS Code:
+Create a virtual environment, install the required Python packages, and open
+the notebook in Jupyter or VS Code:
 
 ```bash
-python -m pip install pandas numpy matplotlib scikit-learn
-jupyter notebook version_alpha_tactical.ipynb
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install pandas numpy matplotlib jupyter
+jupyter notebook lab1pandas.ipynb
 ```
