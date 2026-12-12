@@ -1,14 +1,11 @@
-# Breast Cancer Data Lab
+# Pandas Lab
 
-This project builds on the Pandas and data-science exercises in the reference
-[lab notebook](https://github.com/Apekchhaya/AI-LAB-/blob/main/venv/lab1.ipynb).
-It uses the same scikit-learn Breast Cancer Wisconsin dataset to practice
-statistical analysis with real observations.
+This project builds on the AI, Pandas and data-science exercises in the reference
+
 
 ## Tactical notebook
 
-`version_alpha_tactical.ipynb` tests one focused question: **does tumor mean
-area differ between malignant and benign observations?**
+`version_alpha_tactical.ipynb` tests one focused question: *
 
 The notebook includes a title, learning objectives, background theory, worked
 examples, an analysis, discussion, and conclusion. Its code uses pandas,
